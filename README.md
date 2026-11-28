@@ -46,7 +46,7 @@ curl -i -X POST http://127.0.0.1:5055/auth/register \
    ```bash
    cp .env.example .env
    ```
-   Ensure `DATABASE_URL` points to the `db` Compose service (`postgresql+psycopg://groceries_user:groceries_password@db:5432/student_groceries`) and set a strong `JWT_SECRET` (e.g., `JWT_SECRET=dev-secret-change-me`).
+   Ensure `DATABASE_URL` points to the `db` Compose service (`postgresql+psycopg://groceries_user:groceries_password@db:5432/student_groceries`) and set a strong `JWT_SECRET` (e.g., `JWT_SECRET_KEY=dev-secret-change-me`).
 
 3. **Build and start the services:**
    ```bash

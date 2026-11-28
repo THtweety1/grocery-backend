@@ -21,7 +21,7 @@ services:
     environment:
       FLASK_APP: student_groceries.wsgi:app
       FLASK_ENV: production
-      JWT_SECRET: dev-secret-change-me
+      JWT_SECRET_KEY: dev-secret-change-me
       DATABASE_URL: postgresql+psycopg://groceries_user:groceries_password@db:5432/student_groceries
     depends_on:
       db:
